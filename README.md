@@ -1,0 +1,1 @@
+This interactive Rock Paper Scissors game features a dark-themed UI styled with CSS and an HTML structure that displays real-time results and emojis. The JavaScript engine handles random computer moves and uses localStorage to ensure your win-loss record persists across browser sessions.
